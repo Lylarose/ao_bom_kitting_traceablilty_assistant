@@ -1,5 +1,5 @@
 """
-AI-Powered AO/BOM Kitting & Traceability Assistant
+AO/BOM Kitting & Traceability Assistant
 -------------------------------------------------
 
 
@@ -15,11 +15,6 @@ What it does:
 - Provides a "Previous AOs" tab for traceability review
 - Includes a "Required Quantity Calculator" tab for quick standalone calculations
 
-Optional dependency:
-    pip install pymupdf
-
-This app intentionally avoids requiring paid APIs so it can run as a local prototype.
-If you want true OCR for scanned PDFs, add PaddleOCR or Tesseract later.
 """
 
 import csv
